@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Experience exceptional comfort and luxury at LUXORA Hotels & Resorts.">
+    <title>LUXORA | Luxury Hotel & Resorts</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#home" class="logo">LUXORA<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#about">About</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking" class="nav-book">Book Now</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO LUXORA HOTELS & RESORTS</p>
+                <h1>Experience The Art<br>Of <span>Luxury Living</span></h1>
+                <p class="hero-description">
+                    Discover exceptional comfort, timeless elegance and unforgettable moments.
+                </p>
+                <a href="#booking" class="btn btn-gold">Explore & Book <span>→</span></a>
+            </div>
+            <div class="hero-bottom">
+                <span>01 — 04</span>
+                <span>Luxury • Comfort • Excellence</span>
+            </div>
+        </section>
+
+        <!-- Booking -->
+        <section class="booking-section" id="booking">
+            <div class="booking-heading">
+                <p class="eyebrow">PLAN YOUR EXPERIENCE</p>
+                <h2>Book Your Stay</h2>
+                <p>Find the perfect room for your next getaway.</p>
+            </div>
+
+            <form class="booking-form" id="bookingForm">
+                <div class="form-group">
+                    <label for="checkin">Check In</label>
+                    <input type="date" id="checkin" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="checkout">Check Out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="guests">Guests</label>
+                    <select id="guests" required>
+                        <option value="1">1 Guest</option>
+                        <option value="2" selected>2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                        <option value="6">6 Guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="roomType">Room Type</label>
+                    <select id="roomType" required>
+                        <option value="Deluxe Room">Deluxe Room</option>
+                        <option value="Executive Suite">Executive Suite</option>
+                        <option value="Luxury Villa">Luxury Villa</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-gold booking-btn">Check Availability</button>
+            </form>
+        </section>
+
+        <!-- Rooms -->
+        <section class="section rooms-section" id="rooms">
+            <div class="section-heading">
+                <p class="eyebrow">DISCOVER YOUR SPACE</p>
+                <h2>Rooms & <span>Suites</span></h2>
+                <p>Thoughtfully designed spaces for an extraordinary stay.</p>
+            </div>
+
+            <div class="room-grid">
+                <article class="room-card">
+                    <div class="room-image room-one">
+                        <span class="room-tag">POPULAR</span>
+                    </div>
+                    <div class="room-info">
+                        <p class="room-category">COMFORT & ELEGANCE</p>
+                        <h3>Deluxe Room</h3>
+                        <p>A peaceful retreat with elegant interiors and modern comforts.</p>
+                        <div class="room-footer">
+                            <div><strong>$120</strong><span> / night</span></div>
+                            <button class="text-btn room-book" data-room="Deluxe Room">Book Now →</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="room-card">
+                    <div class="room-image room-two">
+                        <span class="room-tag">EXCLUSIVE</span>
+                    </div>
+                    <div class="room-info">
+                        <p class="room-category">REFINED LIVING</p>
+                        <h3>Executive Suite</h3>
+                        <p>Spacious luxury with a separate lounge and premium amenities.</p>
+                        <div class="room-footer">
+                            <div><strong>$220</strong><span> / night</span></div>
+                            <button class="text-btn room-book" data-room="Executive Suite">Book Now →</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="room-card">
+                    <div class="room-image room-three">
+                        <span class="room-tag">PREMIUM</span>
+                    </div>
+                    <div class="room-info">
+                        <p class="room-category">ULTIMATE ESCAPE</p>
+                        <h3>Luxury Villa</h3>
+                        <p>Private space, beautiful views and an exceptional experience.</p>
+                        <div class="room-footer">
+                            <div><strong>$350</strong><span> / night</span></div>
+                            <button class="text-btn room-book" data-room="Luxury Villa">Book Now →</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="about-section section" id="about">
+            <div class="about-image"></div>
+            <div class="about-content">
+                <p class="eyebrow">THE LUXORA EXPERIENCE</p>
+                <h2>Where Every Stay<br>Becomes A <span>Memory</span></h2>
+                <p>
+                    At LUXORA, luxury is more than beautiful spaces. It is the feeling
+                    of being welcomed, the comfort of thoughtful details and the joy
+                    of experiences worth remembering.
+                </p>
+                <div class="about-stats">
+                    <div><strong>10+</strong><span>Years of Excellence</span></div>
+                    <div><strong>25k+</strong><span>Happy Guests</span></div>
+                    <div><strong>40+</strong><span>Luxury Rooms</span></div>
+                </div>
+                <a href="#contact" class="btn btn-outline">Discover More →</a>
+            </div>
+        </section>
+
+        <!-- Amenities -->
+        <section class="section amenities-section" id="amenities">
+            <div class="section-heading">
+                <p class="eyebrow">MADE FOR YOUR COMFORT</p>
+                <h2>Our <span>Amenities</span></h2>
+                <p>Everything you need for a relaxing and memorable stay.</p>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity"><span>✧</span><h3>Fine Dining</h3><p>Delicious dining experiences.</p></div>
+                <div class="amenity"><span>◈</span><h3>Infinity Pool</h3><p>Relax and unwind in style.</p></div>
+                <div class="amenity"><span>✦</span><h3>Luxury Spa</h3><p>Rejuvenate your mind and body.</p></div>
+                <div class="amenity"><span>⌁</span><h3>Free Wi-Fi</h3><p>Stay connected everywhere.</p></div>
+                <div class="amenity"><span>♧</span><h3>Fitness Center</h3><p>Keep up with your routine.</p></div>
+                <div class="amenity"><span>◇</span><h3>Private Parking</h3><p>Convenience and peace of mind.</p></div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section gallery-section" id="gallery">
+            <div class="section-heading">
+                <p class="eyebrow">A GLIMPSE OF LUXORA</p>
+                <h2>Our <span>Gallery</span></h2>
+                <p>Explore the spaces that make every moment special.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-one"></div>
+                <div class="gallery-item gallery-two"></div>
+                <div class="gallery-item gallery-three"></div>
+                <div class="gallery-item gallery-four"></div>
+                <div class="gallery-item gallery-five"></div>
+            </div>
+        </section>
+
+        <!-- Testimonial -->
+        <section class="testimonial-section">
+            <p class="eyebrow">GUEST EXPERIENCES</p>
+            <div class="stars">★★★★★</div>
+            <h2>“An experience beyond expectations.”</h2>
+            <p class="testimonial-text">
+                Beautiful surroundings, outstanding comfort and wonderful hospitality.
+                Every detail made our stay special.
+            </p>
+            <p class="guest-name">A HAPPY GUEST</p>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-content">
+                <p class="eyebrow">WE ARE HERE FOR YOU</p>
+                <h2>Make Your Next Stay <span>Unforgettable</span></h2>
+                <p>Have a question or need help planning your stay? Get in touch with us.</p>
+                <a href="mailto:reservations@luxora.example" class="btn btn-gold">Contact Us →</a>
+            </div>
+            <div class="contact-details">
+                <div><span>EMAIL</span><p>reservations@luxora.example</p></div>
+                <div><span>PHONE</span><p>+1 234 567 890</p></div>
+                <div><span>LOCATION</span><p>Your City, Your Country</p></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <a href="#home" class="logo">LUXORA<span>.</span></a>
+        <p>Luxury is not a place. It's an experience.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-bottom">© <span id="year"></span> LUXORA Hotels & Resorts. All rights reserved.</div>
+    </footer>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal" id="bookingModal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close">×</button>
+            <p class="eyebrow">YOUR JOURNEY STARTS HERE</p>
+            <h2>Booking Request</h2>
+            <p id="bookingSummary"></p>
+            <p class="demo-note">
+                This is a demo website. Your request has not been sent to a hotel.
+            </p>
+            <button class="btn btn-gold" id="doneButton">Got It</button>
+        </div>
+    </div>
+
+</body>
+</html>
